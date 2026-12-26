@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kyoto Travel Guide</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">My Dream Travel Guide</div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="plan.html">Trip Plan</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section with Soft Pastel Gradient & Upward Plane Animation -->
+    <section class="hero">
+      <div class="plane" aria-hidden="true">✈️</div>
+      <p class="eyebrow">Sakura Season Edition</p>
+      <h1>Welcome to Kyoto</h1>
+      <p>Discover peaceful temples, ancient streets, soft cherry blossoms, and unforgettable food in Japan's cultural heart.</p>
+      <div class="hero-actions">
+        <a href="plan.html" class="btn">Plan Your Trip</a>
+        <a href="#top-places" class="btn btn-outline">Explore Places</a>
+      </div>
+    </section>
+
+    <!-- Quick Facts Strip -->
+    <section class="section-container stats-section">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <strong>Spring</strong>
+          <span>Best Sakura Season</span>
+        </div>
+        <div class="stat-box">
+          <strong>JPY (¥)</strong>
+          <span>Local Currency</span>
+        </div>
+        <div class="stat-box">
+          <strong>1,600+</strong>
+          <span>Buddhist Temples</span>
+        </div>
+        <div class="stat-box">
+          <strong>Easy Rail</strong>
+          <span>Trains &amp; Buses</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Places Section (3 Cards) -->
+    <section id="top-places" class="section-container">
+      <h2>Top Places to Visit</h2>
+      <div class="cards-grid">
+
+        <article class="card">
+          <img src="images/temple.jpg" alt="Red torii gates at Fushimi Inari Shrine in Kyoto">
+          <div class="card-content">
+            <span class="tag">Iconic Landmark</span>
+            <h3>Fushimi Inari Shrine</h3>
+            <p>Walk through thousands of bright red torii gates winding up a peaceful forested mountain.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/bamboo.jpg" alt="Tall green bamboo stalks at Arashiyama Bamboo Grove">
+          <div class="card-content">
+            <span class="tag">Nature Walk</span>
+            <h3>Arashiyama Bamboo Grove</h3>
+            <p>Stroll along a quiet pathway surrounded by towering green bamboo swaying gently in the wind.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/market.jpg" alt="Traditional food stalls at Nishiki Market in Kyoto">
+          <div class="card-content">
+            <span class="tag">Foodie Spot</span>
+            <h3>Nishiki Market</h3>
+            <p>Taste fresh local snacks, matcha desserts, and traditional Japanese street food in this lively market.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Why Visit Section (List of 4 Reasons) -->
+    <section class="section-container reasons-section">
+      <h2>Why Visit Kyoto?</h2>
+      <ul class="reasons-list">
+        <li><strong>Rich History:</strong> Over 1,600 Buddhist temples and 400 Shinto shrines to explore.</li>
+        <li><strong>Amazing Food:</strong> Famous for matcha tea, ramen, sushi, and sweet traditional treats.</li>
+        <li><strong>Beautiful Seasons:</strong> Stunning pink cherry blossoms in spring and fiery red leaves in autumn.</li>
+        <li><strong>Safe &amp; Welcoming:</strong> Very clean streets, friendly locals, and easy public transport.</li>
+      </ul>
+    </section>
+
+    <!-- Extra Culture & Etiquette Cards -->
+    <section class="section-container">
+      <h2>Good to Know Before You Go</h2>
+      <div class="tips-grid">
+        <div class="tip-card">
+          <h3>Quiet Voices</h3>
+          <p>Keep conversations low inside shrines, gardens, and trains so everyone can enjoy the calm vibe.</p>
+        </div>
+        <div class="tip-card">
+          <h3>Carry Small Cash</h3>
+          <p>Smaller snack stalls and temple charms often prefer cash alongside IC transit cards.</p>
+        </div>
+        <div class="tip-card">
+          <h3>Pack Comfort Shoes</h3>
+          <p>You will easily hit 10,000+ steps walking stone paths and hillside trails.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Extra Challenge: Embedded Map -->
+    <section class="section-container map-section">
+      <h2>Kyoto on the Map</h2>
+      <p class="section-subtitle">Bonus iframe challenge showing where Kyoto sits in Japan.</p>
+      <div class="map-wrapper">
+        <iframe
+          title="Map of Kyoto, Japan"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=135.65%2C34.95%2C135.85%2C35.10&amp;layer=mapnik"
+          loading="lazy">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 My Dream Travel Guide | Created for Website Presentation Project</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan Your Trip - Kyoto</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">My Dream Travel Guide</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="plan.html" class="active">Trip Plan</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Trip Plan Table Section (3 Places) -->
+    <section class="section-container">
+      <h2>3-Day Trip Plan</h2>
+      <div class="table-wrapper">
+        <table class="trip-table">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Place</th>
+              <th>Activity</th>
+              <th>Best Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Day 1</td>
+              <td>Fushimi Inari Shrine</td>
+              <td>Hike the red gate trail and take sunrise photos.</td>
+              <td>7:30 AM</td>
+            </tr>
+            <tr>
+              <td>Day 2</td>
+              <td>Arashiyama Bamboo Grove</td>
+              <td>Walk through the bamboo forest and visit the river park.</td>
+              <td>9:00 AM</td>
+            </tr>
+            <tr>
+              <td>Day 3</td>
+              <td>Nishiki Market</td>
+              <td>Try matcha ice cream, buy souvenirs, and enjoy ramen.</td>
+              <td>12:30 PM</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Trip Form Section -->
+    <section class="section-container">
+      <h2>Book Your Dream Trip</h2>
+      <form class="trip-form" action="#" method="post">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="travellers">Number of Travellers</label>
+            <input type="number" id="travellers" name="travellers" min="1" max="20" value="2" required>
+          </div>
+
+          <div class="form-group">
+            <label for="season">Preferred Season</label>
+            <select id="season" name="season">
+              <option value="spring">Spring (Sakura)</option>
+              <option value="autumn">Autumn (Maple Leaves)</option>
+              <option value="winter">Winter (Quiet &amp; Crisp)</option>
+            </select>
+          </div>
+        </div>
+
+        <label for="place">Favorite Place to Visit First</label>
+        <select id="place" name="place">
+          <option value="fushimi">Fushimi Inari Shrine</option>
+          <option value="arashiyama">Arashiyama Bamboo Grove</option>
+          <option value="nishiki">Nishiki Market</option>
+        </select>
+
+        <fieldset class="choice-box">
+          <legend>Travel Pace</legend>
+          <label class="choice-item"><input type="radio" name="pace" value="relaxed" checked> Relaxed &amp; slow</label>
+          <label class="choice-item"><input type="radio" name="pace" value="packed"> Packed sightseeing</label>
+        </fieldset>
+
+        <fieldset class="choice-box">
+          <legend>Optional Experiences</legend>
+          <label class="choice-item"><input type="checkbox" name="extras" value="matcha"> Matcha tea tasting</label>
+          <label class="choice-item"><input type="checkbox" name="extras" value="photos"> Blossom photo walk</label>
+          <label class="choice-item"><input type="checkbox" name="extras" value="crafts"> Pottery workshop</label>
+        </fieldset>
+
+        <label for="notes">Special Wishes</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Any snacks or viewpoints you want to include?"></textarea>
+
+        <button type="submit" class="btn">Submit Trip Request</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 My Dream Travel Guide | Created for Website Presentation Project</p>
+  </footer>
+
+</body>
+</html>
