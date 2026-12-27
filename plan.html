@@ -37,59 +37,57 @@
             <tr>
               <td>Day 1</td>
               <td>Fushimi Inari Shrine</td>
-              <td>Hike the red gate trail and take sunrise photos.</td>
-              <td>7:30 AM</td>
+              <td>Walk the torii gate trail and take photos</td>
+              <td>Early Morning</td>
             </tr>
             <tr>
               <td>Day 2</td>
               <td>Arashiyama Bamboo Grove</td>
-              <td>Walk through the bamboo forest and visit the river park.</td>
-              <td>9:00 AM</td>
+              <td>Explore the bamboo path and river bridge</td>
+              <td>Morning</td>
             </tr>
             <tr>
               <td>Day 3</td>
               <td>Nishiki Market</td>
-              <td>Try matcha ice cream, buy souvenirs, and enjoy ramen.</td>
-              <td>12:30 PM</td>
+              <td>Try matcha sweets, skewers, and local snacks</td>
+              <td>Afternoon</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <!-- Trip Form Section -->
+    <!-- Trip Request Form (Sends to Email via Formspree) -->
     <section class="section-container">
-      <h2>Book Your Dream Trip</h2>
-      <form class="trip-form" action="#" method="post">
-
-        <label for="name">Full Name</label>
-        <input type="text" id="name" name="name" placeholder="Enter your name" required>
-
-        <label for="email">Email Address</label>
-        <input type="email" id="email" name="email" placeholder="you@example.com" required>
-
-        <div class="form-row">
-          <div class="form-group">
-            <label for="travellers">Number of Travellers</label>
-            <input type="number" id="travellers" name="travellers" min="1" max="20" value="2" required>
-          </div>
-
-          <div class="form-group">
-            <label for="season">Preferred Season</label>
-            <select id="season" name="season">
-              <option value="spring">Spring (Sakura)</option>
-              <option value="autumn">Autumn (Maple Leaves)</option>
-              <option value="winter">Winter (Quiet &amp; Crisp)</option>
-            </select>
-          </div>
+      <h2>Request Your Trip Plan</h2>
+      <form class="trip-form" action="https://formspree.io/f/moewyrrr" method="POST">
+        <div class="form-group">
+          <label for="email">laminmyintmo6@gmail.com</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
         </div>
 
-        <label for="place">Favorite Place to Visit First</label>
-        <select id="place" name="place">
-          <option value="fushimi">Fushimi Inari Shrine</option>
-          <option value="arashiyama">Arashiyama Bamboo Grove</option>
-          <option value="nishiki">Nishiki Market</option>
-        </select>
+        <div class="form-group">
+          <label for="travellers">Number of Travellers</label>
+          <input type="number" id="travellers" name="travellers" min="1" max="20" value="2" required>
+        </div>
+
+        <div class="form-group">
+          <label for="season">Preferred Season</label>
+          <select id="season" name="season">
+            <option value="spring">Spring (Sakura)</option>
+            <option value="autumn">Autumn (Maple Leaves)</option>
+            <option value="winter">Winter (Quiet &amp; Crisp)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="place">Favorite Place to Visit First</label>
+          <select id="place" name="place">
+            <option value="fushimi">Fushimi Inari Shrine</option>
+            <option value="arashiyama">Arashiyama Bamboo Grove</option>
+            <option value="nishiki">Nishiki Market</option>
+          </select>
+        </div>
 
         <fieldset class="choice-box">
           <legend>Travel Pace</legend>
@@ -104,8 +102,12 @@
           <label class="choice-item"><input type="checkbox" name="extras" value="crafts"> Pottery workshop</label>
         </fieldset>
 
-        <label for="notes">Special Wishes</label>
-        <textarea id="notes" name="notes" rows="3" placeholder="Any snacks or viewpoints you want to include?"></textarea>
+        <div class="form-group">
+          <label for="notes">Special Wishes</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Any snacks or viewpoints you want to include?"></textarea>
+        </div>
+
+        <input type="hidden" name="_subject" value="New Kyoto Trip Request">
 
         <button type="submit" class="btn">Submit Trip Request</button>
       </form>
